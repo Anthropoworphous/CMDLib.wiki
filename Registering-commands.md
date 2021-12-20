@@ -22,6 +22,7 @@ there is two ways you could register your commands
 > Ever wondered what are those `@Command` for?
 > Well, this is it, it's used for the API to recognize it as a command
 > Just put `@Command` before the class that's extending the CMD class
+> You'll need to shade the CMDLib into your project to use this though
 > For example
 ```java
     @Command
@@ -42,3 +43,4 @@ there is two ways you could register your commands
         CMDRegister.registerCMD(this, "com.github.anthropoworphous.commands")
     }
 ```
+> This is it, all commands in the package "com.github.anthropoworphous.commands" is now registered
